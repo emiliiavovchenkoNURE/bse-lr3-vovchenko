@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CraftTools.Core/CraftTools.Core.csproj" />
+  <Project Path="CraftTools.Tests/CraftTools.Tests.csproj" />
+</Solution>

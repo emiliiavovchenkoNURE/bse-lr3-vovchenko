@@ -1,0 +1,11 @@
+C:\Users\vovch\OneDrive\Pulpit\навчання\ОПІ\bse-lr3-vovchenko\CraftTools.Core\bin\Debug\net10.0\CraftTools.Core.deps.json
+C:\Users\vovch\OneDrive\Pulpit\навчання\ОПІ\bse-lr3-vovchenko\CraftTools.Core\bin\Debug\net10.0\CraftTools.Core.dll
+C:\Users\vovch\OneDrive\Pulpit\навчання\ОПІ\bse-lr3-vovchenko\CraftTools.Core\bin\Debug\net10.0\CraftTools.Core.pdb
+C:\Users\vovch\OneDrive\Pulpit\навчання\ОПІ\bse-lr3-vovchenko\CraftTools.Core\obj\Debug\net10.0\CraftTools.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vovch\OneDrive\Pulpit\навчання\ОПІ\bse-lr3-vovchenko\CraftTools.Core\obj\Debug\net10.0\CraftTools.Core.AssemblyInfoInputs.cache
+C:\Users\vovch\OneDrive\Pulpit\навчання\ОПІ\bse-lr3-vovchenko\CraftTools.Core\obj\Debug\net10.0\CraftTools.Core.AssemblyInfo.cs
+C:\Users\vovch\OneDrive\Pulpit\навчання\ОПІ\bse-lr3-vovchenko\CraftTools.Core\obj\Debug\net10.0\CraftTools.Core.csproj.CoreCompileInputs.cache
+C:\Users\vovch\OneDrive\Pulpit\навчання\ОПІ\bse-lr3-vovchenko\CraftTools.Core\obj\Debug\net10.0\CraftTools.Core.dll
+C:\Users\vovch\OneDrive\Pulpit\навчання\ОПІ\bse-lr3-vovchenko\CraftTools.Core\obj\Debug\net10.0\refint\CraftTools.Core.dll
+C:\Users\vovch\OneDrive\Pulpit\навчання\ОПІ\bse-lr3-vovchenko\CraftTools.Core\obj\Debug\net10.0\CraftTools.Core.pdb
+C:\Users\vovch\OneDrive\Pulpit\навчання\ОПІ\bse-lr3-vovchenko\CraftTools.Core\obj\Debug\net10.0\ref\CraftTools.Core.dll

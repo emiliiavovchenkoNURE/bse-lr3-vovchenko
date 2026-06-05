@@ -1,0 +1,204 @@
+{
+  "CraftTools.Core.dll": {
+    "C:\\Users\\vovch\\OneDrive\\Pulpit\\навчання\\ОПІ\\bse-lr3-vovchenko\\CraftTools.Core\\FavoriteManager.cs": {
+      "CraftTools.Core.Resource": {
+        "System.Int32 CraftTools.Core.Resource::get_Id()": {
+          "Lines": {
+            "9": 26
+          },
+          "Branches": []
+        },
+        "System.String CraftTools.Core.Resource::get_Title()": {
+          "Lines": {
+            "10": 3
+          },
+          "Branches": []
+        },
+        "System.String CraftTools.Core.Resource::get_Category()": {
+          "Lines": {
+            "11": 7
+          },
+          "Branches": []
+        },
+        "System.Int32 CraftTools.Core.Resource::get_Rating()": {
+          "Lines": {
+            "12": 6
+          },
+          "Branches": []
+        }
+      },
+      "CraftTools.Core.FavoriteManager": {
+        "System.Int32 CraftTools.Core.FavoriteManager::get_MaxCapacity()": {
+          "Lines": {
+            "18": 27
+          },
+          "Branches": []
+        },
+        "System.Void CraftTools.Core.FavoriteManager::AddToFavorites(CraftTools.Core.Resource)": {
+          "Lines": {
+            "22": 15,
+            "23": 15,
+            "24": 1,
+            "26": 14,
+            "27": 1,
+            "29": 16,
+            "30": 1,
+            "32": 12,
+            "33": 12
+          },
+          "Branches": [
+            {
+              "Line": 23,
+              "Offset": 25,
+              "EndOffset": 27,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 1
+            },
+            {
+              "Line": 23,
+              "Offset": 25,
+              "EndOffset": 38,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 14
+            },
+            {
+              "Line": 26,
+              "Offset": 62,
+              "EndOffset": 64,
+              "Path": 0,
+              "Ordinal": 2,
+              "Hits": 1
+            },
+            {
+              "Line": 26,
+              "Offset": 62,
+              "EndOffset": 75,
+              "Path": 1,
+              "Ordinal": 3,
+              "Hits": 13
+            },
+            {
+              "Line": 29,
+              "Offset": 100,
+              "EndOffset": 102,
+              "Path": 0,
+              "Ordinal": 4,
+              "Hits": 1
+            },
+            {
+              "Line": 29,
+              "Offset": 100,
+              "EndOffset": 113,
+              "Path": 1,
+              "Ordinal": 5,
+              "Hits": 12
+            }
+          ]
+        },
+        "System.Collections.Generic.List`1<CraftTools.Core.Resource> CraftTools.Core.FavoriteManager::FilterByCategory(System.String)": {
+          "Lines": {
+            "37": 3,
+            "38": 3,
+            "39": 1,
+            "41": 5,
+            "42": 2
+          },
+          "Branches": [
+            {
+              "Line": 38,
+              "Offset": 27,
+              "EndOffset": 29,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 1
+            },
+            {
+              "Line": 38,
+              "Offset": 27,
+              "EndOffset": 40,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 2
+            }
+          ]
+        },
+        "System.Void CraftTools.Core.FavoriteManager::UpdateRating(CraftTools.Core.Resource,System.Int32)": {
+          "Lines": {
+            "46": 5,
+            "47": 5,
+            "48": 2,
+            "50": 6,
+            "51": 3,
+            "52": 0,
+            "54": 3,
+            "55": 3
+          },
+          "Branches": [
+            {
+              "Line": 47,
+              "Offset": 16,
+              "EndOffset": 18,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 4
+            },
+            {
+              "Line": 47,
+              "Offset": 16,
+              "EndOffset": 24,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 1
+            },
+            {
+              "Line": 47,
+              "Offset": 27,
+              "EndOffset": 29,
+              "Path": 0,
+              "Ordinal": 2,
+              "Hits": 2
+            },
+            {
+              "Line": 47,
+              "Offset": 27,
+              "EndOffset": 40,
+              "Path": 1,
+              "Ordinal": 3,
+              "Hits": 3
+            },
+            {
+              "Line": 51,
+              "Offset": 70,
+              "EndOffset": 72,
+              "Path": 0,
+              "Ordinal": 4,
+              "Hits": 0
+            },
+            {
+              "Line": 51,
+              "Offset": 70,
+              "EndOffset": 83,
+              "Path": 1,
+              "Ordinal": 5,
+              "Hits": 3
+            }
+          ]
+        },
+        "System.Int32 CraftTools.Core.FavoriteManager::GetFavoritesCount()": {
+          "Lines": {
+            "57": 1
+          },
+          "Branches": []
+        },
+        "System.Void CraftTools.Core.FavoriteManager::.ctor()": {
+          "Lines": {
+            "17": 12
+          },
+          "Branches": []
+        }
+      }
+    }
+  }
+}
